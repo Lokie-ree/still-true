@@ -10,6 +10,8 @@ export default defineConfig([
   {
     ignores: [
       "dist",
+      // Local scratch (git-excluded via .git/info/exclude); not in any tsconfig.
+      ".local",
       "eslint.config.js",
       "convex/_generated",
       "postcss.config.js",
